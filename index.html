@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Castle Chess Academy — World-Class Online Chess Classes</title>
+  <meta name="description" content="Expert online chess classes for kids and adults at Castle Chess Academy, led by FIDE-rated chess coaches and built on deep care, personal attention, and a genuine commitment to every child’s growth.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-topbar">
+      <div class="container nav-topbar-inner">
+        <a href="tel:+916380290078" class="topbar-link" aria-label="Call Castle Chess Academy">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>+91 6380290078</span>
+        </a>
+        <a href="mailto:skkanishkyk@gmail.com" class="topbar-link" aria-label="Email Castle Chess Academy">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="20" height="16" x="2" y="4" rx="2"/>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+          <span>skkanishkyk@gmail.com</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Castle Chess Academy Home">
+        <span class="brand-icon" aria-hidden="true">
+          <!-- Crisp white rook/castle emblem matching reference aesthetic -->
+          <svg viewBox="0 0 32 32" width="26" height="26" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 5h3v3h3V5h4v3h3V5h3v6.5l-2.5 2.5v2h-11v-2L8 11.5V5zm2.5 13h11l1.5 6.5H9L10.5 18zM7 26h18v2.5H7V26z"/>
+          </svg>
+        </span>
+        <span class="brand-name">Castle Chess Academy</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#why-us" class="nav-link">Why Us</a>
+        <a href="#programs" class="nav-link">Programs</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <button type="button" class="btn btn-nav mobile-only-cta" data-open-modal="demoModal">Book Free Demo</button>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-nav desktop-only-cta" data-open-modal="demoModal">Book Free Demo</button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="3" y="8" width="18" height="4" rx="1" fill="#e6514b"/>
+                <rect x="5" y="12" width="14" height="9" rx="1" fill="#f0b83a"/>
+                <rect x="10.7" y="8" width="2.6" height="13" fill="#e6514b"/>
+                <path d="M12 8C10.5 8 7.5 6.8 7.5 5C7.5 3.6 8.8 3 9.8 3.5C10.8 4 11.6 6 12 8ZM12 8C13.5 8 16.5 6.8 16.5 5C16.5 3.6 15.2 3 14.2 3.5C13.2 4 12.4 6 12 8Z" fill="#f0b83a"/>
+              </svg>
+            </span>
+            <span>FREE Demo Class</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="title-light">World-Class Online</span>
+            <span class="title-gold title-with-icon">
+              Chess Classes
+              <svg class="inline-rook" viewBox="0 0 32 32" width="44" height="44" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                <path d="M9 5h3v3h2.5V5h3v3H20V5h3v6.2l-2.5 2.3V16h-9v-2.5L9 11.2V5z" fill="#7c63c9" stroke="#3c2d6e" stroke-width="1.2"/>
+                <path d="M11 16.5h10l1.8 7.5H9.2l1.8-7.5z" fill="#684fb8" stroke="#3c2d6e" stroke-width="1.2"/>
+                <rect x="7" y="24" width="18" height="3.5" rx="1.2" fill="#523b9e" stroke="#3c2d6e" stroke-width="1.2"/>
+              </svg>
+            </span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Expert online chess classes for kids and adults, built on deep care, personal attention, and a genuine commitment to every child’s growth. Learn directly from FIDE-rated chess coaches dedicated to nurturing strategic thinking and lasting confidence.
+          </p>
+
+          <div class="hero-cta-group">
+            <button type="button" class="btn btn-hero-primary" data-open-modal="demoModal">Book Free Demo</button>
+            <a href="#programs" class="btn btn-hero-secondary">Explore Programs</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="puzzle-card" id="heroPuzzleCard">
+            <div class="puzzle-tabs" role="tablist" aria-label="Choose a Mate in 2 puzzle">
+              <button type="button" class="puzzle-tab active" role="tab" aria-selected="true" data-puzzle="0">Puzzle 1</button>
+              <button type="button" class="puzzle-tab" role="tab" aria-selected="false" data-puzzle="1">Puzzle 2</button>
+              <button type="button" class="puzzle-tab" role="tab" aria-selected="false" data-puzzle="2">Puzzle 3</button>
+            </div>
+            <div class="interactive-board-shell">
+              <div class="chess-board" id="puzzleBoard" role="grid" aria-label="Interactive chess puzzle: Mate in 2 moves, White to move"></div>
+            </div>
+            <div class="puzzle-caption">
+              <div class="puzzle-title-group">
+                <span class="puzzle-title">Mate in 2 moves</span>
+                <span class="puzzle-sub" id="puzzleSub">Puzzle 1 of 3 — move a White piece</span>
+              </div>
+              <div class="puzzle-meta">
+                <span class="puzzle-turn" id="puzzleStatus" role="status" aria-live="polite">
+                  <span class="turn-dot" aria-hidden="true"></span>
+                  <span>White to move</span>
+                </span>
+                <button type="button" class="puzzle-reset-btn" id="puzzleResetBtn" aria-label="Reset puzzle" title="Reset puzzle">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+                    <path d="M3 3v5h5"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <div class="puzzle-solve-cta" id="puzzleSolveCta" hidden>
+              <p id="puzzleSolveCtaText">Brilliant! Want your child to spot mates like this?</p>
+              <div class="puzzle-solve-actions">
+                <button type="button" class="btn btn-solve-demo" data-open-modal="demoModal">Book a Free Demo &rarr;</button>
+                <button type="button" class="btn btn-solve-next" id="puzzleNextBtn">Next Puzzle &rarr;</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero-stats-wrap">
+        <div class="hero-stats" aria-label="Castle Chess Academy achievements">
+          <div class="hero-stat-item">
+            <span class="hero-stat-number">100+</span>
+            <span class="hero-stat-label">Active Students</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-number">15+</span>
+            <span class="hero-stat-label">Expert Coaches</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-number">5+</span>
+            <span class="hero-stat-label">Countries Served</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-number">60+</span>
+            <span class="hero-stat-label">FIDE-Rated Players Produced</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-Page Video Showcase -->
+    <section class="video-showcase" id="academy-film" aria-label="Castle Chess Academy showcase video">
+      <video
+        id="showcaseVideo"
+        class="showcase-video"
+        src="assets/rook-rising.mp4"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+      >
+        Your browser does not support the video tag.
+      </video>
+
+      <div class="video-controls" aria-label="Video playback controls">
+        <button type="button" class="video-ctrl-btn" id="videoPlayBtn" aria-label="Pause video" aria-pressed="false">
+          <svg class="icon-pause" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+            <rect x="6" y="4" width="4" height="16" rx="1"/>
+            <rect x="14" y="4" width="4" height="16" rx="1"/>
+          </svg>
+          <svg class="icon-play" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" hidden>
+            <path d="M6.5 4.2a1 1 0 0 1 1.5-.86l12.2 7.8a1 1 0 0 1 0 1.72L8 20.66a1 1 0 0 1-1.5-.86V4.2z"/>
+          </svg>
+        </button>
+
+        <button type="button" class="video-ctrl-btn" id="videoMuteBtn" aria-label="Unmute video" aria-pressed="true">
+          <svg class="icon-muted" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M11 5 6 9H2v6h4l5 4V5z"/>
+            <line x1="22" y1="9" x2="16" y2="15"/>
+            <line x1="16" y1="9" x2="22" y2="15"/>
+          </svg>
+          <svg class="icon-unmuted" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <path d="M11 5 6 9H2v6h4l5 4V5z"/>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+          </svg>
+          <span class="video-ctrl-label" id="videoMuteLabel">Unmute</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="section why-section" id="why-us">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Why Choose Us</span>
+          <h2 class="section-title">Built for Steady, Measurable <span class="text-gold">Chess Progress</span></h2>
+          <p class="section-subtitle">
+            Short, consistent coaching sessions keep students energized and focused—turning curiosity into disciplined calculation and real board confidence.
+          </p>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card reveal">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <polyline points="12 7 12 12 15.5 14"/>
+              </svg>
+            </div>
+            <h3>Focused 45-Min Format</h3>
+            <p>Long enough to teach real strategy and play a guided game, short enough to maintain sharp concentration every single session.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7"/>
+                <rect x="14" y="3" width="7" height="7"/>
+                <rect x="3" y="14" width="7" height="7"/>
+                <rect x="14" y="14" width="7" height="7"/>
+              </svg>
+            </div>
+            <h3>Interactive Live Boards</h3>
+            <p>Every class runs on shared digital boards where students draw lines, solve puzzles live, and test candidate moves in real time.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
+                <path d="M4 22h16"/>
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/>
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
+              </svg>
+            </div>
+            <h3>Tournament Readiness</h3>
+            <p>Learn clock discipline, practical opening choices, endgame conversion, and calm decision-making under competitive pressure.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3>Dedicated Mentorship</h3>
+            <p>Experienced, patient coaches adapt lessons to each student’s pace—encouraging questions and independent thinking over rote memorization.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 3v18h18"/>
+                <path d="m19 9-5 5-4-4-3 3"/>
+              </svg>
+            </div>
+            <h3>Monthly Progress Tracking</h3>
+            <p>Parents receive concise monthly recaps covering strengths, tactical blind spots, practice habits, and next-level milestones.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+              </svg>
+            </div>
+            <h3>Curated Puzzle Sets</h3>
+            <p>Between sessions, students practice bite-sized homework puzzles matched directly to that week’s tactical or positional theme.</p>
+          </article>
+        </div>
+
+        <!-- 45-Minute Class Blueprint -->
+        <div class="blueprint reveal">
+          <div class="blueprint-head">
+            <span class="blueprint-tag">Inside Every Session</span>
+            <h3>How a 45-Minute Class Flows</h3>
+          </div>
+          <div class="blueprint-steps">
+            <div class="blueprint-step">
+              <div class="step-time">00 – 10 min</div>
+              <h4>Tactical Warm-Up</h4>
+              <p>Quick board-vision puzzles to sharpen focus and recall patterns from the previous session.</p>
+            </div>
+            <div class="blueprint-step">
+              <div class="step-time">10 – 30 min</div>
+              <h4>Core Concept & Strategy</h4>
+              <p>Interactive lesson on an opening principle, tactical motif, middlegame plan, or essential endgame.</p>
+            </div>
+            <div class="blueprint-step">
+              <div class="step-time">30 – 45 min</div>
+              <h4>Guided Sparring & Review</h4>
+              <p>Apply the day’s concept in live play followed by instant move-by-move coach feedback.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Global Reach & Chess Resources Section -->
+    <section class="section global-section" id="global-reach">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Global Community &amp; Resources</span>
+          <h2 class="section-title">Teaching Students Worldwide With <span class="text-gold">1,000+ Chess Resources</span></h2>
+          <p class="section-subtitle">
+            We coach students from all over the world through live online classes powered by an extensive library of 1,000+ chess books, modern chess software, and hand-picked training databases.
+          </p>
+        </div>
+
+        <!-- Student Countries -->
+        <div class="countries-showcase reveal">
+          <p class="countries-label">Our Students Join Live From</p>
+          <div class="countries-grid">
+            <div class="country-card">
+              <img src="https://flagcdn.com/w80/in.png" alt="Flag of India" width="52" height="35" loading="lazy">
+              <div class="country-card-text">
+                <strong>India</strong>
+                <span>IST Friendly Batches</span>
+              </div>
+            </div>
+
+            <div class="country-card">
+              <img src="https://flagcdn.com/w80/us.png" alt="Flag of the United States" width="52" height="35" loading="lazy">
+              <div class="country-card-text">
+                <strong>USA</strong>
+                <span>EST &amp; PST Friendly</span>
+              </div>
+            </div>
+
+            <div class="country-card">
+              <img src="https://flagcdn.com/w80/ro.png" alt="Flag of Romania" width="52" height="35" loading="lazy">
+              <div class="country-card-text">
+                <strong>Romania</strong>
+                <span>EET Friendly Batches</span>
+              </div>
+            </div>
+
+            <div class="country-card">
+              <img src="https://flagcdn.com/w80/ca.png" alt="Flag of Canada" width="52" height="35" loading="lazy">
+              <div class="country-card-text">
+                <strong>Canada</strong>
+                <span>Flexible Time Zones</span>
+              </div>
+            </div>
+          </div>
+          <p class="countries-footnote">Plus live 1-on-1 &amp; group scheduling open to students everywhere around the globe.</p>
+        </div>
+
+        <!-- Chess Learning Resources -->
+        <div class="resources-grid">
+          <article class="resource-card reveal">
+            <div class="resource-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>
+              </svg>
+            </div>
+            <div class="resource-stat">1,000+</div>
+            <h3>Chess Books Library</h3>
+            <p>Curated classics and modern guides covering openings, middlegame planning, tactics, and essential endgames—tailored to every rating level.</p>
+          </article>
+
+          <article class="resource-card reveal">
+            <div class="resource-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                <path d="M8 21h8M12 17v4"/>
+              </svg>
+            </div>
+            <div class="resource-stat">Pro Tools</div>
+            <h3>Chess Software &amp; Engines</h3>
+            <p>Interactive training software, modern chess engines, and opening explorers help visualize ideas, verify variations, and eliminate repeat mistakes.</p>
+          </article>
+
+          <article class="resource-card reveal">
+            <div class="resource-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                <path d="M3 5v14a9 3 0 0 0 18 0V5"/>
+                <path d="M3 12a9 3 0 0 0 18 0"/>
+              </svg>
+            </div>
+            <div class="resource-stat">Curated</div>
+            <h3>Master Game Databases</h3>
+            <p>Thousands of annotated grandmaster games and real-world student positions organized by theme so every lesson feels practical and memorable.</p>
+          </article>
+
+          <article class="resource-card reveal">
+            <div class="resource-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2 2 7l10 5 10-5-10-5Z"/>
+                <path d="m2 17 10 5 10-5"/>
+                <path d="m2 12 10 5 10-5"/>
+              </svg>
+            </div>
+            <div class="resource-stat">Structured</div>
+            <h3>Interactive Puzzle Banks</h3>
+            <p>Custom worksheets, tactical motifs, and endgame drills extracted from top chess literature and software for focused between-class practice.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How We Are Different Section -->
+    <section class="section differ-section" id="how-we-differ">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">How We Are Different</span>
+          <h2 class="section-title">What Our Live Chess Classes <span class="text-gold">Actually Look Like</span></h2>
+          <p class="section-subtitle">
+            Most online academies rely on random puzzles and casual games. At Castle Chess Academy, we teach with <strong>1,000+ classic and modern chess books</strong> inside professional <strong>ChessBase software</strong>—giving every student the exact structured training used by serious competitive players.
+          </p>
+        </div>
+
+        <div class="showcase-grid">
+          <article class="showcase-card reveal">
+            <button type="button" class="showcase-img-btn" data-lightbox="assets/chessbase-books.png" data-caption="1,000+ Interactive Chess Books — Structured chapter-by-chapter study such as Art of Attack in Chess by Vladimir Vukovic" aria-label="Enlarge screenshot: 1,000+ interactive chess books in ChessBase">
+              <img src="assets/chessbase-books.png" alt="ChessBase interactive book preview showing Art of Attack in Chess by Vladimir Vukovic with structured chapters" loading="lazy">
+              <span class="zoom-hint" aria-hidden="true">Click to enlarge</span>
+            </button>
+            <div class="showcase-body">
+              <span class="showcase-badge">1,000+ Chess Books</span>
+              <h3>Structured Book-Guided Curriculum</h3>
+              <p>
+                Every class is built around timeless chess literature—like <em>Art of Attack in Chess</em>—taught chapter by chapter. Your child learns real attacking patterns, king-safety rules, and long-term plans instead of guessing one-move tricks.
+              </p>
+            </div>
+          </article>
+
+          <article class="showcase-card reveal">
+            <button type="button" class="showcase-img-btn" data-lightbox="assets/chessbase-analysis.jpg" data-caption="Annotated Master Games & Live Fritz Engine Analysis — Real move-by-move coaching commentary inside ChessBase" aria-label="Enlarge screenshot: Annotated master game and engine analysis in ChessBase">
+              <img src="assets/chessbase-analysis.jpg" alt="ChessBase live board showing annotated Chigorin vs Burn master game with prose commentary and Fritz engine evaluation" loading="lazy">
+              <span class="zoom-hint" aria-hidden="true">Click to enlarge</span>
+            </button>
+            <div class="showcase-body">
+              <span class="showcase-badge">Pro ChessBase + Engine</span>
+              <h3>Master Commentary &amp; Live Analysis</h3>
+              <p>
+                Students study classic grandmaster games side by side with clear written explanations, alternative variations, and live Fritz engine evaluation—turning every single position into a crystal-clear lesson in calculation and judgment.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="differ-pillars reveal">
+          <div class="pillar-card">
+            <span class="pillar-old">Instead of random puzzles</span>
+            <h4>Chapter-by-Chapter Mastery</h4>
+            <p>Each lesson connects logically to the next using our library of 1,000+ books so skills build steadily and stay permanently.</p>
+          </div>
+          <div class="pillar-card">
+            <span class="pillar-old">Instead of passive watching</span>
+            <h4>Guided Thinking &amp; Explanation</h4>
+            <p>Coaches pause at critical moments, ask students to compare candidate moves, and explain the exact reason behind every plan.</p>
+          </div>
+          <div class="pillar-card">
+            <span class="pillar-old">Instead of guessing online</span>
+            <h4>Real Tournament Habits</h4>
+            <p>By training with annotated master games and proper engine review, students build calm calculation and confidence for rated play.</p>
+          </div>
+        </div>
+
+        <div class="differ-cta reveal">
+          <p>See this exact teaching style live with your child—no obligation, no credit card needed.</p>
+          <button type="button" class="btn btn-hero-primary" data-open-modal="demoModal">Experience It in a FREE Demo Class</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section class="section programs-section" id="programs">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow eyebrow-dark">Our Programs</span>
+          <h2 class="section-title">A Clear Path From <span class="text-gold">First Move to Mastery</span></h2>
+          <p class="section-subtitle">
+            Every track follows our proven rhythm of <strong>8 classes/month</strong>, <strong>45 minutes each</strong>, <strong>2 classes/week</strong>.
+          </p>
+
+          <div class="format-toggle" role="group" aria-label="Choose coaching format">
+            <button type="button" class="toggle-btn active" data-format="group" aria-pressed="true">Small Group (Max 6)</button>
+            <button type="button" class="toggle-btn" data-format="private" aria-pressed="false">1-on-1 Private</button>
+          </div>
+        </div>
+
+        <div class="programs-grid">
+          <!-- Beginner -->
+          <article class="program-card reveal">
+            <div class="program-top">
+              <div class="program-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" width="32" height="32" fill="currentColor">
+                  <path d="M16 5a4.5 4.5 0 0 0-2.6 8.2L11 16h10l-2.4-2.8A4.5 4.5 0 0 0 16 5zm-3.8 12.5L10.5 24h11l-1.7-6.5h-7.6zM8 25.5h16V28H8v-2.5z"/>
+                </svg>
+              </div>
+              <span class="level-badge">Beginner · Ages 6+</span>
+            </div>
+            <h3>Pawn Foundations</h3>
+            <p class="program-desc">Ideal for brand-new players learning how pieces coordinate, stay safe, and deliver clean checkmates.</p>
+            <div class="program-cadence" data-group-text="Small Group · 8 classes/mo · 45 min" data-private-text="1-on-1 Coach · 8 classes/mo · 45 min">
+              Small Group · 8 classes/mo · 45 min
+            </div>
+            <ul class="program-features">
+              <li>Piece movement, value & board coordinates</li>
+              <li>Opening principles & king safety habits</li>
+              <li>Basic checkmates & avoiding blunders</li>
+              <li>Simple forks, pins & skewers</li>
+              <li>Weekly recap & friendly mini-games</li>
+            </ul>
+            <button type="button" class="btn btn-program" data-open-modal="demoModal" data-program="Pawn Foundations (Beginner)">Book Free Demo</button>
+          </article>
+
+          <!-- Intermediate (Featured) -->
+          <article class="program-card featured reveal">
+            <span class="popular-pill">Most Popular</span>
+            <div class="program-top">
+              <div class="program-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" width="32" height="32" fill="currentColor">
+                  <path d="M22.5 9.5C22.5 6.8 19.8 5 16.5 5H14l-1.5 2L9.5 11.5l1.5 3.5 3.5-1.5c.4 1.5-.8 3.6-2.5 5.2L9.5 21.5V24h13v-3.5l-1.2-2.2c2.1-2.3 1.2-6 1.2-8.8zM8 25.5h16V28H8v-2.5z"/>
+                </svg>
+              </div>
+              <span class="level-badge">Intermediate · 800–1300</span>
+            </div>
+            <h3>Knight Tactics</h3>
+            <p class="program-desc">For players who know the rules and want sharper calculation, stronger middlegames, and fewer missed wins.</p>
+            <div class="program-cadence" data-group-text="Small Group · 8 classes/mo · 45 min" data-private-text="1-on-1 Coach · 8 classes/mo · 45 min">
+              Small Group · 8 classes/mo · 45 min
+            </div>
+            <ul class="program-features">
+              <li>Multi-move tactical combinations & vision</li>
+              <li>Candidate moves & blunder-check routine</li>
+              <li>Structured plans in classic openings</li>
+              <li>Essential king-and-pawn endgames</li>
+              <li>Guided game review & puzzle homework</li>
+            </ul>
+            <button type="button" class="btn btn-program btn-program-featured" data-open-modal="demoModal" data-program="Knight Tactics (Intermediate)">Book Free Demo</button>
+          </article>
+
+          <!-- Advanced -->
+          <article class="program-card reveal">
+            <div class="program-top">
+              <div class="program-icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" width="32" height="32" fill="currentColor">
+                  <path d="M8 5h3v3h3V5h4v3h3V5h3v6.5l-2.5 2.5v2h-11v-2L8 11.5V5zm2.5 13h11l1.5 6.5H9L10.5 18zM7 26h18v2.5H7V26z"/>
+                </svg>
+              </div>
+              <span class="level-badge">Tournament · 1300+</span>
+            </div>
+            <h3>Castle Mastery</h3>
+            <p class="program-desc">Competitive coaching built for ambitious players aiming for school teams, rated events, and consistent podium finishes.</p>
+            <div class="program-cadence" data-group-text="Small Group · 8 classes/mo · 45 min" data-private-text="1-on-1 Coach · 8 classes/mo · 45 min">
+              Small Group · 8 classes/mo · 45 min
+            </div>
+            <ul class="program-features">
+              <li>Personalized White & Black repertoire</li>
+              <li>Deep positional evaluation & pawn structures</li>
+              <li>Practical rook & minor-piece endgames</li>
+              <li>Annotated tournament-game debriefs</li>
+              <li>Clock management & match psychology</li>
+            </ul>
+            <button type="button" class="btn btn-program" data-open-modal="demoModal" data-program="Castle Mastery (Tournament)">Book Free Demo</button>
+          </article>
+        </div>
+
+        <p class="programs-note reveal">
+          Not sure which level fits best? We assess every student during their complimentary 1-on-1 demo class and recommend the ideal group or track.
+        </p>
+      </div>
+    </section>
+
+    <!-- Parent Reviews & Rating Gains Section -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Parent Reviews &amp; Results</span>
+          <h2 class="section-title">Trusted by Families <span class="text-gold">Around the World</span></h2>
+          <p class="section-subtitle">
+            Real stories of steady improvement, sharper focus, and tournament confidence from students across India, USA, Romania, and Canada.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="review-top">
+              <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">
+              “The structured ChessBase lessons and personal attention transformed how my son calculates. He used to rush every move—now he calmly looks for tactics and genuinely loves every class.”
+            </p>
+            <div class="review-author">
+              <img src="https://flagcdn.com/w40/in.png" alt="India flag" width="28" height="19" loading="lazy">
+              <div>
+                <strong>Priya Nair</strong>
+                <span>Parent · Chennai, India</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-top">
+              <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">
+              “Finding patient FIDE-rated coaches who fit our US evening schedule was a game changer. Seeing real classic books taught live instead of random puzzles makes Castle Chess Academy stand out.”
+            </p>
+            <div class="review-author">
+              <img src="https://flagcdn.com/w40/us.png" alt="United States flag" width="28" height="19" loading="lazy">
+              <div>
+                <strong>David Miller</strong>
+                <span>Parent · Austin, USA</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-top">
+              <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">
+              “The game reviews after tournaments are clear and encouraging. My daughter learned stronger opening plans, stopped blundering in time trouble, and earned her first FIDE rating.”
+            </p>
+            <div class="review-author">
+              <img src="https://flagcdn.com/w40/ro.png" alt="Romania flag" width="28" height="19" loading="lazy">
+              <div>
+                <strong>Andrei Popescu</strong>
+                <span>Parent · Bucharest, Romania</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-top">
+              <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            </div>
+            <p class="review-quote">
+              “My child looks forward to class twice a week without a single reminder. The coaches truly care about steady progress and keep every session interactive and focused.”
+            </p>
+            <div class="review-author">
+              <img src="https://flagcdn.com/w40/ca.png" alt="Canada flag" width="28" height="19" loading="lazy">
+              <div>
+                <strong>Meera Sharma</strong>
+                <span>Parent · Toronto, Canada</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-eyebrow">Contact Us</span>
+          <h2 class="section-title">Ready to Make Your <span class="text-gold">First Move?</span></h2>
+          <p class="section-subtitle">
+            Have questions about batch timings, age groups, or tournament prep? Reach out anytime—or reserve a free demo session right now.
+          </p>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+              </span>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:skkanishkyk@gmail.com">skkanishkyk@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </span>
+              <div>
+                <strong>Phone / WhatsApp</strong>
+                <a href="tel:+916380290078">+91 6380290078</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </span>
+              <div>
+                <strong>Class Hours</strong>
+                <span>Mon – Sun · Flexible Global Time Zones</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Compact FAQ Accordion -->
+          <div class="faq-list" aria-label="Frequently asked questions">
+            <details class="faq-item">
+              <summary>What happens in the FREE demo class?</summary>
+              <p>A coach meets the student on a live interactive board, runs fun mini-puzzles to gauge current level, teaches a practical idea, and recommends the right batch.</p>
+            </details>
+            <details class="faq-item">
+              <summary>What equipment does my child need?</summary>
+              <p>Just a laptop, tablet, or desktop with a stable internet connection and microphone. No paid chess software is required.</p>
+            </details>
+            <details class="faq-item">
+              <summary>What if we miss one of the 8 monthly classes?</summary>
+              <p>We share the lesson summary and puzzles afterward, and you can reschedule into a makeup session with advance notice.</p>
+            </details>
+          </div>
+        </div>
+
+        <div class="contact-form-card reveal">
+          <h3>Send a Quick Message</h3>
+          <p class="form-intro">We reply with recommended batch options within 24 hours.</p>
+
+          <form id="contactForm" class="academy-form" novalidate>
+            <div class="form-group">
+              <label for="contactName">Student or Parent Name</label>
+              <input type="text" id="contactName" name="name" placeholder="e.g., Arjun Patel" required>
+            </div>
+
+            <div class="form-group">
+              <label for="contactPhone">Phone Number</label>
+              <div class="phone-field" data-phone-picker="contact">
+                <button type="button" class="country-trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Select country code">
+                  <img class="country-flag" src="https://flagcdn.com/w40/in.png" alt="" width="22" height="15">
+                  <span class="country-dial">+91</span>
+                  <svg class="country-chevron" viewBox="0 0 20 20" width="14" height="14" fill="currentColor" aria-hidden="true">
+                    <path d="M5.3 7.3a1 1 0 0 1 1.4 0L10 10.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 0-1.4z"/>
+                  </svg>
+                </button>
+                <input type="tel" id="contactPhone" name="phone" inputmode="numeric" autocomplete="tel-national" placeholder="9876543210" maxlength="10" required>
+                <div class="country-dropdown" hidden>
+                  <input type="text" class="country-search" placeholder="Search country or code (e.g., India, +1)..." aria-label="Search country">
+                  <ul class="country-list" role="listbox"></ul>
+                </div>
+              </div>
+              <span class="field-hint" id="contactPhoneHint">India (+91): enter exactly 10 digits (0/10)</span>
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail">Gmail Address</label>
+              <input type="email" id="contactEmail" name="email" autocomplete="email" placeholder="example@gmail.com" required>
+              <span class="field-hint" id="contactEmailHint">Must end with @gmail.com</span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactAge">Student Age</label>
+                <select id="contactAge" name="age">
+                  <option value="6-8">6 – 8 years</option>
+                  <option value="9-12">9 – 12 years</option>
+                  <option value="13-17">13 – 17 years</option>
+                  <option value="18+">Adult (18+)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="contactProgram">Interested Program</label>
+                <select id="contactProgram" name="program">
+                  <option value="Not sure yet">Not sure yet — assess in demo</option>
+                  <option value="Pawn Foundations (Beginner)">Pawn Foundations (Beginner)</option>
+                  <option value="Knight Tactics (Intermediate)">Knight Tactics (Intermediate)</option>
+                  <option value="Castle Mastery (Tournament)">Castle Mastery (Tournament)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage">Message (Optional)</label>
+              <textarea id="contactMessage" name="message" rows="3" placeholder="Share current playing experience or preferred class days..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-submit">Send Inquiry</button>
+            <div class="form-feedback" id="contactFeedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#home" class="brand footer-brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="22" height="22" fill="currentColor">
+            <path d="M8 5h3v3h3V5h4v3h3V5h3v6.5l-2.5 2.5v2h-11v-2L8 11.5V5zm2.5 13h11l1.5 6.5H9L10.5 18zM7 26h18v2.5H7V26z"/>
+          </svg>
+        </span>
+        <span class="brand-name">Castle Chess Academy</span>
+      </a>
+
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#programs">Programs</a>
+        <a href="#contact">Contact</a>
+        <button type="button" class="footer-link-btn" data-open-modal="demoModal">Book Free Demo</button>
+      </nav>
+
+      <p class="footer-copy">&copy; 2026 Castle Chess Academy. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Book Free Demo Modal -->
+  <div class="modal-backdrop" id="demoModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="demoModalTitle">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close modal">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M18 6 6 18M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <div class="modal-header">
+        <span class="hero-badge modal-badge">FREE Demo Class</span>
+        <h2 id="demoModalTitle">Book Your Free Chess Demo</h2>
+        <p>Experience a live 45-minute interactive session with a Castle Chess Academy coach—no credit card required.</p>
+      </div>
+
+      <form id="demoForm" class="academy-form" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="demoName">Student Name</label>
+            <input type="text" id="demoName" name="name" placeholder="Student name" required>
+          </div>
+          <div class="form-group">
+            <label for="demoAge">Age</label>
+            <input type="number" id="demoAge" name="age" min="5" max="99" placeholder="e.g., 10" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="demoPhone">Phone Number</label>
+          <div class="phone-field" data-phone-picker="demo">
+            <button type="button" class="country-trigger" aria-haspopup="listbox" aria-expanded="false" aria-label="Select country code">
+              <img class="country-flag" src="https://flagcdn.com/w40/in.png" alt="" width="22" height="15">
+              <span class="country-dial">+91</span>
+              <svg class="country-chevron" viewBox="0 0 20 20" width="14" height="14" fill="currentColor" aria-hidden="true">
+                <path d="M5.3 7.3a1 1 0 0 1 1.4 0L10 10.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 0 1 0-1.4z"/>
+              </svg>
+            </button>
+            <input type="tel" id="demoPhone" name="phone" inputmode="numeric" autocomplete="tel-national" placeholder="9876543210" maxlength="10" required>
+            <div class="country-dropdown" hidden>
+              <input type="text" class="country-search" placeholder="Search country or code (e.g., India, +1)..." aria-label="Search country">
+              <ul class="country-list" role="listbox"></ul>
+            </div>
+          </div>
+          <span class="field-hint" id="demoPhoneHint">India (+91): enter exactly 10 digits (0/10)</span>
+        </div>
+
+        <div class="form-group">
+          <label for="demoEmail">Parent / Student Gmail</label>
+          <input type="email" id="demoEmail" name="email" autocomplete="email" placeholder="example@gmail.com" required>
+          <span class="field-hint" id="demoEmailHint">Must end with @gmail.com</span>
+        </div>
+
+        <div class="form-group">
+          <label for="demoProgram">Preferred Track</label>
+          <select id="demoProgram" name="program">
+            <option value="Not sure yet">Not sure yet — assess in demo</option>
+            <option value="Pawn Foundations (Beginner)">Pawn Foundations (Beginner)</option>
+            <option value="Knight Tactics (Intermediate)">Knight Tactics (Intermediate)</option>
+            <option value="Castle Mastery (Tournament)">Castle Mastery (Tournament)</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-submit">Confirm Free Demo Request</button>
+        <div class="form-feedback" id="demoFeedback" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Screenshot Lightbox Modal -->
+  <div class="lightbox-backdrop" id="imageLightbox" hidden aria-hidden="true">
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-label="Classroom screenshot preview">
+      <button type="button" class="modal-close lightbox-close" id="lightboxClose" aria-label="Close preview">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M18 6 6 18M6 6l12 12"/>
+        </svg>
+      </button>
+      <img id="lightboxImg" src="" alt="">
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/916380290078?text=Hi%2C%20I%27d%20like%20to%20book%20a%20free%20demo%20class%20at%20Castle%20Chess%20Academy."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp to book a free demo class"
+  >
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.04 0C5.46 0 .1 5.36.1 11.94c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.92 11.92 0 0 0 5.78 1.47h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.47-8.41zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.72.98.99-3.63-.23-.37a9.85 9.85 0 0 1-1.51-5.25C2.17 6.5 6.6 2.06 12.05 2.06c2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.44-4.43 9.85-9.88 9.85zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+    </svg>
+    <span class="whatsapp-label">WhatsApp</span>
+  </a>
+
+  <script src="countries.js"></script>
+  <script src="script.js"></script>
+  <script src="puzzle.js"></script>
+</body>
+</html>
